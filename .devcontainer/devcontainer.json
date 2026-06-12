@@ -1,0 +1,22 @@
+{
+  // "image": "mcr.microsoft.com/devcontainers/java:25",  
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": "."
+  },
+  // "remoteUser": "root",
+  "remoteUser": "hostuser",
+  "containerUser": "hostuser",
+  "updateRemoteUserUID": true,
+  
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack"
+      ]
+    }
+  },
+
+  "postCreateCommand": "java -version && mvn -version"
+}
+
